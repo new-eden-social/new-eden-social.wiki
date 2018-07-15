@@ -7,8 +7,8 @@ API for EVE Book website. It's getting data from ESI, zKillboard, redisQ and it'
 API can be access on this urls, depending with what version you wan't to work with.
 
 
-| Branch  | API                       | WEB                       |
-| ------- | ------------------------- | ------------------------- |
-| develop | api.dev.evebook.online    |web.dev.evebook.online     |
-| master  | api.staging.evebook.online|web.staging.evebook.online |
-| release | api.evebook.online        |evebook.online             |
+| Version        | API                            | WEB                       |Documentation|
+| -------------- | ------------------------------ | ------------------------- |-------------|
+| master branch  | api.development.evebook.online |development.evebook.online | [Development](http://api.development.evebook.online/docs)
+| latest release | api.evebook.online             |evebook.online             | [Release](http://api.evebook.online/docs)
+
